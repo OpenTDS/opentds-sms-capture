@@ -1,0 +1,16 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+.DS_Store
+# Signing keys and built apps never belong in the repository
+*.jks
+*.keystore
+keystore.properties
+*.apk
+*.aab
+# The deployment's device keys
+sms-device-keys.txt

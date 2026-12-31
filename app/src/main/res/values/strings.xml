@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenTDS SMS Capture</string>
+    <string name="grant">Grant permissions</string>
+    <string name="app_settings">Open app settings</string>
+    <string name="need_permissions">This app needs the SMS permission to receive texts, and the Phone permission to tell the SIMs apart. If Android refuses the SMS permission, open the app settings, tap ⋮, then Allow restricted settings.</string>
+    <string name="unused_warning">Android may remove these permissions if you don’t open the app for a few months. To prevent that, open the app settings and turn off the option to pause or manage the app if unused.</string>
+    <string name="endpoint">Endpoint</string>
+    <string name="endpoint_hint">https://api.example.com</string>
+    <string name="endpoint_help">The address of your OpenTDS deployment. /v1/sms/receive is added if you leave it out.</string>
+    <string name="secret">Secret (device key)</string>
+    <string name="secret_hint_new">Paste the device key</string>
+    <string name="secret_hint_saved">Saved. Type here only to replace it</string>
+    <string name="secret_help">One of the keys in the deployment’s sms-device-keys.txt. It is encrypted on this phone and never shown again.</string>
+    <string name="sims">SIMs to capture</string>
+    <string name="sims_help">Switch on each SIM whose texts should be sent, and enter that SIM’s own number.</string>
+    <string name="no_sims">No active SIM found.</string>
+    <string name="number_hint">Service number, e.g. +61400000000</string>
+    <string name="save">Save and check</string>
+    <string name="not_saved">Not saved. %1$s</string>
+    <string name="saved_ok">Saved. Check passed: %1$s.</string>
+    <string name="saved_problem">Saved, but the check failed: %1$s.</string>
+    <string name="saved_none_on">Saved. No SIM is switched on, so nothing will be sent.</string>
+    <string name="checking">Checking…</string>
+    <string name="activity">Recent activity</string>
+    <string name="no_activity">Nothing yet.</string>
+</resources>
